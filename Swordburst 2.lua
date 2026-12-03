@@ -18,7 +18,7 @@ local queue_on_teleport = queue_on_teleport or (syn and syn.queue_on_teleport) o
 if queue_on_teleport then
     queue_on_teleport([[
         if isfile('Bluu/Swordburst 2/autoexec') and readfile('Bluu/Swordburst 2/autoexec') == 'true' then
-            loadstring(game:HttpGet('https://raw.githubusercontent.com/Neuublue/Bluu/main/Swordburst2.lua'))()
+            loadstring(game:HttpGet('https://raw.githubusercontent.com/Edgarr1804/SB2-/main/Swordburst%202.lua'))()
         end
     ]])
 end
